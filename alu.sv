@@ -23,6 +23,7 @@ module alu(
                 stmp = {a[31],a} - {b[31],b}; v = stmp[32] ^ stmp[31];
             end
             4'h4: result = b; // MOV
+            4'h5: result = a ^ b // XOR
             default: result = 32'b0;
         endcase
         n = result[31]; z = (result == 0);
