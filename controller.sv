@@ -23,7 +23,7 @@ module controller(
             use_shift = !instr[25] && (instr[11:7] != 0 || instr[6:5] != 0);
             case (opcode)
                 4'h0: begin alu_ctrl=4'h0; reg_write=1; end // AND
-                4'h1: begin alu_ctrl=4'h0; reg_write=1; end // AND variant
+                4'h1: begin alu_ctrl=4'h5; reg_write=1; end // XOR
                 4'h2: begin alu_ctrl=4'h3; reg_write=1; end // SUB
                 4'h4: begin alu_ctrl=4'h2; reg_write=1; end // ADD
                 4'hC: begin alu_ctrl=4'h1; reg_write=1; end // ORR
